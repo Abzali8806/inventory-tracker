@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/ 
+*.pyc
+.DS_Store
+*.egg-info/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# editor-specific config
+.vscode/
+
+# claude - project context
+CLAUDE.md
